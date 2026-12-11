@@ -2,9 +2,9 @@
 
 #### I'm Matt and I am a full stack engineer working for Deloitte
 
-Check out my portfolio at [![](./images/portfolio-favicon.png) mattfreshwaters.dev](https://mattfreshwaters.dev/).
+Check out my portfolio at <a href="https://mattfreshwaters.dev/"><img src="./images/portfolio-favicon.png" width="16" height="16" alt=""> mattfreshwaters.dev</a>.
 
 
-[![Linkedin](./images//linkedin.png) LinkedIn](https://www.linkedin.com/in/matthew-freshwaters/)
+<a href="https://www.linkedin.com/in/matthew-freshwaters/"><img src="./images/linkedin.png" width="24" height="24" alt=""> LinkedIn</a>
 
-![gmail logo](./images//gmail.png) contact@mattfreshwaters.dev
+<img src="./images/gmail.png" width="24" height="18" alt="Gmail"> contact@mattfreshwaters.dev
