@@ -5,4 +5,4 @@
 
 [![Linkedin](./images//linkedin.png) LinkedIn](https://www.linkedin.com/in/matthew-freshwaters/)
 
-![gmail logo](./images//gmail.png) MattFreshy@gmail.com
+![gmail logo](./images//gmail.png) contact@mattfreshwaters.dev
